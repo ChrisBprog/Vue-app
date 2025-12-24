@@ -10,8 +10,7 @@
 a,
 .green {
   text-decoration: none;
-  color: hsla(160, 100%, 37%, 1);
-  transition: 0.4s;
+  color: rgba(0, 170, 162, 0.7);
   padding: 3px;
 }
 
